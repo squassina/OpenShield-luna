@@ -1,8 +1,9 @@
 {
-  "source": "AdGuard CNAME original trackers list",
-  "source_url": "https://github.com/AdguardTeam/cname-trackers",
+  "entry_count": 99,
   "feed_url": "https://github.com/AdguardTeam/cname-trackers/blob/master/data/combined_original_trackers_justdomains.txt",
   "license": "MIT",
-  "source_commit": "dd5bd59eda209a97efeee1ee7898e119c582a13b",
-  "updated_at": "2026-11-05T15:48:54+00:00"
+  "source": "AdGuard CNAME original trackers list",
+  "source_commit": "8d8449f35d52d80e307f18f7df34330c78666cde",
+  "source_url": "https://github.com/AdguardTeam/cname-trackers",
+  "updated_at": "2026-11-30T14:46:21+00:00"
 }
