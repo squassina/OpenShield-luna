@@ -38,7 +38,7 @@ COPY scripts/update_cname_tracker_feed.py ./scripts/update_cname_tracker_feed.py
 # The official image already contains Chromium and its OS libraries.
 # Avoid apt-get / Playwright's --with-deps downloads in CI, where mirror DNS
 # failures can make browser installation fail before tests even start.
-FROM mcr.microsoft.com/playwright/python:v1.65.2-noble@sha256:38dd67fc654b56b3cba611e4c8eb71cd33750e1cd29eea2a5dc00b484817a75f AS browser-test
+FROM mcr.microsoft.com/playwright/python:v1.66.0-noble@sha256:3bf4f79ee1a783259b966e0b6f5ec2275c50090afdcb08b12bb4cc03d53396d0 AS browser-test
 
 ENV PLAYWRIGHT_BROWSERS_PATH=/ms-playwright
 
