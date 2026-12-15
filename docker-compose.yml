@@ -3,7 +3,7 @@ name: openshield-luna
 services:
   openshield-db:
     container_name: openshield-luna-db
-    image: postgres:16-alpine@sha256:1d5b02d3a9941fbd52437db4107f8c52d6297dac553ca1e5c299ebb3756b4857
+    image: postgres:16-alpine@sha256:38fc304aa5b136f221507ef048367b45c83eb46f171b72bb944de128966a79d6
     environment:
       OPENSHIELD_DEPLOYMENT_MODE: ${OPENSHIELD_DEPLOYMENT_MODE:-development}
       POSTGRES_USER: openshield
